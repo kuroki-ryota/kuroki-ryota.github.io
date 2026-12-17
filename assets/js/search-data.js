@@ -136,6 +136,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-attended-trends-in-logic-xxvi-sendai-japan-23-27-november-2026",
           title: 'I attended Trends in Logic XXVI, Sendai (Japan), 23-27 November 2026.',
           description: "",
+          section: "News",},{id: "news-i-attended-証明論-計算論シンポジウム-2026-ookayama-japan-07-09-december-2026",
+          title: 'I attended 証明論・計算論シンポジウム 2026, Ookayama (Japan), 07-09 December 2026.',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
